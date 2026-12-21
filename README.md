@@ -1,68 +1,85 @@
-<h1>Hello, I'm Juliana 👋</h1>
+<div align="center">
+
+<h1>Hello, I'm Juliana</h1>
 
 <p>
-  <a href="https://github.com/jbitterz"><img src="https://img.shields.io/badge/@jbitterz-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/TeamMAJORA"><img src="https://img.shields.io/badge/@TeamMAJORA-24292e?style=flat-square&logo=github&logoColor=white" /></a>
-  <!-- <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> -->
+  <a href="https://github.com/jbitterz"><img src="https://img.shields.io/badge/@jbitterz-111111?style=flat&logo=github&logoColor=white&labelColor=111111&color=2a2a2a" /></a>
+  <a href="https://github.com/TeamMAJORA"><img src="https://img.shields.io/badge/@TeamMAJORA-111111?style=flat&logo=github&logoColor=white&labelColor=111111&color=2a2a2a" /></a>
 </p>
-
-<i>💻 Student developer building full-stack web apps.</i><br/>
-<i>🐾 Currently building RescueBase, a pet adoption platform with smart matching.</i><br/>
-Really into JavaScript right now | Automating stuff to make it better |  Hardware tinkerer<br/>
-I can diagnose your PC (it's probably the RAM)<br/>
-<i>🤔 kinsa who?</i>
-
-<h2>Currently working on</h2>
 
 <p>
-  <a href="https://github.com/TeamMAJORA/rescue-base">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TeamMAJORA&repo=rescue-base&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
-  <a href="https://github.com/TeamMAJORA/rescuebase-server">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TeamMAJORA&repo=rescuebase-server&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
+  <sub>Student developer building full-stack web apps.</sub><br/>
+  <sub>Currently building RescueBase, a pet adoption platform with smart matching.</sub><br/>
+  <sub>Into JavaScript · automating things · hardware tinkering</sub>
 </p>
 
-<h2>Other projects</h2>
+<p><sub><i>I can diagnose your PC (it's probably the RAM).</i></sub></p>
+
+</div>
+
+---
+
+<h3>Currently working on</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/TeamMAJORA/rescue-base">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=TeamMAJORA&repo=rescue-base&theme=transparent&hide_border=true&show_owner=true" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/TeamMAJORA/rescuebase-server">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=TeamMAJORA&repo=rescuebase-server&theme=transparent&hide_border=true&show_owner=true" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<h3>Other projects</h3>
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/jbitterz/QuickBite">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=QuickBite&theme=transparent&hide_border=true" />
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/jbitterz/vanity_system">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=vanity_system&theme=transparent&hide_border=true" />
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/jbitterz/PHP-VALIDOR">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=PHP-VALIDOR&theme=transparent&hide_border=true" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<h3>Tech stack</h3>
 
 <p>
-  <a href="https://github.com/jbitterz/QuickBite">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=QuickBite&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
-  <a href="https://github.com/jbitterz/vanity_system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=vanity_system&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
-  <a href="https://github.com/jbitterz/PHP-VALIDOR">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jbitterz&repo=PHP-VALIDOR&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  </a>
+  <img src="https://img.shields.io/badge/HTML5-111111?style=flat&logo=html5&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=flat&logo=css3&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat&logo=javascript&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat&logo=typescript&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/PHP-111111?style=flat&logo=php&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Python-111111?style=flat&logo=python&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/React-111111?style=flat&logo=react&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Next.js-111111?style=flat&logo=nextdotjs&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=flat&logo=nodedotjs&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat&logo=tailwindcss&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=flat&logo=mysql&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Supabase-111111?style=flat&logo=supabase&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat&logo=git&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/VS_Code-111111?style=flat&logo=visualstudiocode&logoColor=white&labelColor=111111&color=2a2a2a" />
+  <img src="https://img.shields.io/badge/Vercel-111111?style=flat&logo=vercel&logoColor=white&labelColor=111111&color=2a2a2a" />
 </p>
 
-<h2>My Tech Stack</h2>
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
-
-<h2>Stats</h2>
+<h3>Stats</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jbitterz/jbitterz/main/github-metrics.svg" alt="Metrics" />
+  <img src="https://raw.githubusercontent.com/jbitterz/jbitterz/main/github-metrics.svg" alt="Metrics" width="100%" />
 </p>
