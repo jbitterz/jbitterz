@@ -13,7 +13,7 @@
   <sub>Into JavaScript · automating things · hardware tinkering</sub>
 </p>
 
-<p><sub><i>I can diagnose your PC (it's probably the RAM).</i></sub></p>
+<p><sub><i>I can diagnose your PC (it's probably the RAM)🤔.</i></sub></p>
 
 </div>
 
